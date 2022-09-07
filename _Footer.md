@@ -26,5 +26,5 @@ A live-performing B videos C pictures D nothing
 9.If the course can be changed into internal next semester，what is your opinion？
 A strongly agree B agree C netural D disagree
 
-10.What is the main method for the school to recommend students for MPHIL degree？（test means paper test or face test or both）
-A GPA ranking B GPA ranking + test C GPA ranking + paper test + experimental test D others
+10.What is the main feeling of students which feels hard for the online course for over weeks？
+A difficult be solved good B hard and can be partly solved C anxious but can be solved for pass  D anxious and think it can be failed
