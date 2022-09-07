@@ -1,0 +1,17 @@
+Welcome to the Future-team wiki!
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-02ff4f3f-7fff-a9f4-2bef-4cf035e77980"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The working responsibility of each member are listed in the table below：</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Name | Student Number | Skills | Role
+-- | -- | -- | --
+Jianqi Lin | s4443012 | Design, documentation, user experience, light programming (SQL, HTML, Javascript, PHP) | Program developer, designer
+Xinchuan Ren | s4706774 | presentation；documentation | Product manager
+Tao Cheng | s4718266 | Planning, UX Design, programming | Product anaylst
+Haoming Tang | s4690142 | UI/UX Design, research, user testing | Designer, evaluator
+Shenda Wo | s4672400 | UX/UI Design, research | Designer, evaluator
+Zhijie Zhang | s4602504 | UX Design, research, documentation | Designer, developer
+
+</div></b><!--EndFragment-->
+</body>
+</html>
