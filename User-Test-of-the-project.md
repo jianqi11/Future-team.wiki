@@ -1,0 +1,11 @@
+We conducted a user test with Ms. Li, a graduate student in biology at a university in China. We have interviewed her before and this time we conducted a user test with her using photo-type.
+
+We made a request to Lee to watch a biology lab session through our photo-type.
+1. First, Lee completed the basic information and authentication on the registration screen to register for an account on our platform, and then she went to the main page dedicated to students.
+In the interface, Lee selected the "Biology" option on the left-hand side and went to a list of recommended biology-related videos, where she checked the basic information of the videos and finally chose a suitable video, which she found very helpful after watching it. She then became interested in the video's creator, Jesson. Lee searched for 'Jesson' in the search bar, found the videos he had uploaded and watched a biology lab session.
+3. Lee exited the interface and found that Jesson was live-streaming the lesson. She chose to enter Jesson’s live-streaming room and sent a pop-up to interact and ask questions.
+4. Problems in the test: Throughout the test, Lee found that the recommended videos in ExperoSpace did not show the name of the video maker directly, and that some low-rated videos would be ranked in front of the high-rated ones. Then she could only send text when watching a live stream, which she felt did not allow teachers to focus on the questions she sent in a timely manner.
+
+Comments on our project: I would like to see more targeted recommendations in ExperoSpace and to be able to show the video maker's information directly and to see all the videos made by the maker by clicking on his avatar. On the other hand, the platform should have a voice or sound effect to prompt the teacher when students ask questions during the live broadcast, so that the teacher can notice and answer the students' questions in time.
+
+We will continue to develop more photo-types and conduct more comprehensive user testing.
