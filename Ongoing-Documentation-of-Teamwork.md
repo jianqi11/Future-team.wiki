@@ -39,4 +39,4 @@ Shenda wo: Post
 
 Zhijie Zhang: User testing report
 
-Tao Cheng:
+Tao Cheng: Complete the rest of the website prototype. To show 
