@@ -25,7 +25,8 @@ Shenda wo: High fidelity prototype
 
 Zhijie Zhang: End user testing
 
-Tao Cheng:
+Tao Cheng: High fidelity prototype and Framework design. Completed the login and signup website with html, css. Then, gather all html files by other teammates to solve the Api issues. As for the framework, I use one suitable framework example to approach our project's social and mobile features.
+
 
 Week-12
 
