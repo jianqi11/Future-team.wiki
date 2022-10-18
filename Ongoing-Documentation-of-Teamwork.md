@@ -35,7 +35,7 @@ Xinchuan Ren: Check the required assessment and ensure all the assessment is suc
 
 Haoming Tang: Function design report
 
-Shenda wo: Post
+Shenda wo: poster (Make posters and typesetting designs for our team projects.)
 
 Zhijie Zhang: User testing report
 
