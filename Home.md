@@ -10,7 +10,7 @@ Xinchuan Ren | s4706774 | presentation；documentation | Product manager
 Tao Cheng | s4718266 | Planning, UX Design, programming | Product anaylst
 Haoming Tang | s4690142 | UI/UX Design, research, user testing | Designer, evaluator
 Shenda Wo | s4672400 | UX/UI Design, research | Designer, evaluator
-Zhijie Zhang | s4602504 | UX Design, research, documentation | Designer, developer
+Zhijie Zhang | s4602504 | UX Design, research, documentation | Designer, tester
 
 </div></b><!--EndFragment-->
 </body>
