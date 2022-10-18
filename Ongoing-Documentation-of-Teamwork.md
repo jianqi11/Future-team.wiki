@@ -19,13 +19,13 @@ Jianqi Lin:
 
 Xinchuan Ren: Re-design the online consulting function and add the discussion board for students in each public course.
 
-Haoming Tang: High fidelity prototype 
+Haoming Tang: High-fidelity prototype 
 
-Shenda wo: High fidelity prototype
+Shenda wo: High-fidelity prototype
 
 Zhijie Zhang: User testing. Responsible for user testing in the middle and late stages of the project, collecting feedback results and proposing new design ideas and revisions to assist in the completion of prototype design.
 
-Tao Cheng:
+Tao Cheng: Framework and high-fidelity prototype. Complete the framework for our project, to show our project features, which will guide us to develop the proof-of-concept prototype. As for the high-fidelity prototype, I complete the login and signup html website. And then gather all other html files from teammates, to solve the API issues.
 
 Week-12
 
