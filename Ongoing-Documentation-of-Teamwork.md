@@ -8,7 +8,7 @@ Haoming Tang: Medium prototype (We discussed the main functions of our product a
 
 Shenda wo: Medium prototype (We discussed the main functions of our product and designed the UI interface, and each interface can jump between them.)
 
-Zhijie Zhang: Mid-term user testing
+Zhijie Zhang: Literature review and Interview. The literature was searched and reviewed to provide theoretical support for the design ideas. Responsible for interviewing target users, collecting data and analyzing the feedback results to improve the design content. 
 
 Tao Cheng: Medium prototype. Testing the medium-fidelity prototypes to find out the shortages, then discussed with other two teammates to achieve social & mobile features for this section.
 
@@ -23,10 +23,9 @@ Haoming Tang: High fidelity prototype
 
 Shenda wo: High fidelity prototype
 
-Zhijie Zhang: End user testing
+Zhijie Zhang: User testing. Responsible for user testing in the middle and late stages of the project, collecting feedback results and proposing new design ideas and revisions to assist in the completion of prototype design.
 
-Tao Cheng: High fidelity prototype and Framework design. Completed the login and signup website with html, css. Then, gather all html files by other teammates to solve the Api issues. As for the framework, I use one suitable framework example to approach our project's social and mobile features.
-
+Tao Cheng:
 
 Week-12
 
