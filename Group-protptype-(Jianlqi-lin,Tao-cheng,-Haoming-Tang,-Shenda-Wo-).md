@@ -23,3 +23,55 @@ Users can use this interface to ask professors some questions. There will be som
 ### Design reason
 The search function can help students quickly find the answers they want. They can also choose their favorite teachers.
 The private message function can shorten the distance between professors and students, and can quickly get effective replies.  This can effectively help students solve some problems arising from the experiment.  In addition, professors can also gain benefits in this link.
+# High fidelity prototype
+We used HTML to create a High fidelity prototype。The social features include: a. bullet chat with voice broadcast b. comment and Q&A c. share the link of course via website d. forum for discussion e. messages via website
+The mobile features include: a. responsive design b. camera captures face during the experiment c. messages via mobile phone
+## Login registration interface
+![image](https://user-images.githubusercontent.com/112048199/196401901-07010ef2-aa71-456a-9b86-8db982b05258.png)
+![image](https://user-images.githubusercontent.com/112048199/196401927-bf661a21-c194-46c4-a9e8-2c716d6b32c0.png)
+
+This is our login and registration interface. Our background selection is a picture about the experimental operation. This kind of background picture fits our theme very well.
+## Homepage
+![image](https://user-images.githubusercontent.com/112048199/196402092-0c7cd25c-59a9-44e9-81f2-8d4d3bf62f8c.png)
+
+We designed a simple homepage layout. There are 4 function modules on our homepage that can be clicked. They are live broadcast function, upload video function, Q&A function and forum function.
+### Design reason
+Minimalist websites often use solid colors, textured pictures and artistic typography. Such websites will give users a sense of elegance and refinement. Simple layouts usually improve conversion. Minimal design helps to highlight our functions, reduce interference by eliminating unnecessary elements, and let users focus on the core content of the website. On the homepage, we can effectively improve the conversion rate of the website through the prominent guide button and friendly user experience.
+## Live broadcast interface
+![image](https://user-images.githubusercontent.com/112048199/196402267-33a725ab-206d-4472-b6cb-7c8afa9c40dd.png)
+
+After clicking the live broadcast function, a prompt will appear to open the camera. Click start to open the camera.
+![image](https://user-images.githubusercontent.com/112048199/196402423-f7cb4ad1-1d61-457b-bc2d-6f42039659b5.png)
+
+Here we use a responsive layout, and our website can be used by mobile phones or computers. During the live broadcast, the professor can see the bullet screen sent by the students. The professor can also select the voice broadcast bullet screen. In addition, users can click the share button to share the live link with friends.
+
+### Design reason
+Responsive layout
+Responsive layout is a concept proposed by Ethan Marcotte in May 2010. Responsive layout can provide users of different terminals with a more comfortable interface and a better user experience, both on PC and mobile. good experience.
+
+Camera: 
+The camera live broadcast can be adapted to multi-terminal users, whether it is a PC or a mobile terminal, it can be broadcast live through the camera. And we are equipped with a fully automatic capture stand, which can record videos within a range of 1m-1.5m from the professor.
+
+Bullet chat
+The sliding bullet screen we designed has voice broadcast function. When teaching the live course, professor can see some questions sent by the students, and can hear the voice of the bullet screen broadcast. In experiments, professors tend to focus on the experimental content, so they will ignore the problems of students. The voice broadcast pop-up screen function designed by us can well increase the interaction between students and teachers.
+
+Share
+When users see a good live course, they can directly share it with users who currently use the software. In addition, they can also directly copy the live link to social media for forwarding. A good sharing can expand the communication scope, make full disclosure, make more people know our products, and increase the interaction between people.
+## Upload video page
+![image](https://user-images.githubusercontent.com/112048199/196402699-fdc74e4d-1ad7-457d-bb3c-fe651246d631.png)
+
+Click the Upload Video button on the homepage to enter the upload video interface. Select a file and click upload to complete the upload.
+### Private message interface
+
+Click the Q&A button on the homepage to enter the private message interface.
+### Design reason
+The private message function can shorten the distance between professors and students, and can quickly get effective replies. This can effectively help students solve some problems arising from the experiment. In addition, professors can also gain benefits in this link.
+### Forum interface
+![image](https://user-images.githubusercontent.com/112048199/196402983-f1b52322-58ec-4b91-b8cc-644374b9f6c7.png)
+
+Click the forum button on the home page to enter the forum interface. Users can see any post about the experiment and comment here.
+### Design reason
+Forum
+This is a forum dedicated to experimental projects, which can attract people with real common interests to exchange and discuss together, which is conducive to the classification, integration and collection of information. The thematic forum plays an important role in academic research and teaching.
+Comment
+People can add comments below the post to discuss with each other.
