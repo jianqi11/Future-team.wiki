@@ -4,9 +4,9 @@ Jianqi Lin:
 
 Xinchuan Ren:
 
-Haoming Tang:
+Haoming Tang: Miduem prototype
 
-Shenda wo:
+Shenda wo: Miduem prototype
 
 Zhijie Zhang:
 
@@ -19,9 +19,10 @@ Jianqi Lin:
 
 Xinchuan Ren:
 
-Haoming Tang:
+Haoming Tang: High fidelity prototype
 
-Shenda wo:
+Shenda wo: High fidelity prototype
+
 
 Zhijie Zhang:
 
@@ -33,9 +34,9 @@ Jianqi Lin:
 
 Xinchuan Ren:
 
-Haoming Tang:
+Haoming Tang: Function design report
 
-Shenda wo:
+Shenda wo: Post
 
 Zhijie Zhang:
 
