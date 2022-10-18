@@ -2,7 +2,7 @@ Week-10
 
 Jianqi Lin:
 
-Xinchuan Ren:
+Xinchuan Ren: Design the interacting interface of the face-catching functional page
 
 Haoming Tang: Medium prototype (We discussed the main functions of our product and designed the UI interface, and each interface can jump between them.)
 
