@@ -39,4 +39,4 @@ Shenda wo: poster (Make posters and typesetting designs for our team projects.)
 
 Zhijie Zhang: User testing report
 
-Tao Cheng: Complete the rest of the website prototype. To show 
+Tao Cheng: Complete the rest of the website prototype and test the functionality. To be specific, we divided the website into four parts: online live stream, upload files, answer questions, and forum. Based on these features, we can achieve the most significant social and mobile features. Also, I updated the final version framework for our project, which guided us for completing the final version prototype.  
