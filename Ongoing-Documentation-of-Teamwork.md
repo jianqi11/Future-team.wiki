@@ -8,7 +8,7 @@ Haoming Tang: Miduem prototype
 
 Shenda wo: Miduem prototype
 
-Zhijie Zhang:
+Zhijie Zhang: Mid-term user testing
 
 Tao Cheng:
 
@@ -23,8 +23,7 @@ Haoming Tang: High fidelity prototype
 
 Shenda wo: High fidelity prototype
 
-
-Zhijie Zhang:
+Zhijie Zhang: End user testing
 
 Tao Cheng:
 
@@ -38,6 +37,6 @@ Haoming Tang: Function design report
 
 Shenda wo: Post
 
-Zhijie Zhang:
+Zhijie Zhang: User testing report
 
 Tao Cheng:
