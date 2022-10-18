@@ -17,7 +17,7 @@ Week-11
 
 Jianqi Lin:
 
-Xinchuan Ren:
+Xinchuan Ren: Re-design the online consulting function and add the discussion board for students in each public course.
 
 Haoming Tang: High fidelity prototype 
 
@@ -31,7 +31,7 @@ Week-12
 
 Jianqi Lin:
 
-Xinchuan Ren:
+Xinchuan Ren: Check the required assessment and ensure all the assessment is successfully submitted.
 
 Haoming Tang: Function design report
 
