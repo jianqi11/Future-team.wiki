@@ -15,3 +15,5 @@ Zhijie Zhang | s4602504 | UX Design, research, documentation | Designer, tester
 </div></b><!--EndFragment-->
 </body>
 </html>
+
+**Problem Space**:(Reference from 2.2.3 Problem Space)
