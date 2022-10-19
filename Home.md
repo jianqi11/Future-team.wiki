@@ -1,9 +1,9 @@
 Welcome to the Future-team wiki!
 
 **Here is our Conference poster & Promotional Material**<br>
-poster(in 2.2.1）==> https://github.com/jianqi11/Future-team/wiki/2.-Ongoing-Documentation-of-Teamwork#221-promotional-poster<br>
+poster(in [2.2.1 Promotional Poster]）==> https://github.com/jianqi11/Future-team/wiki/2.-Ongoing-Documentation-of-Teamwork#221-promotional-poster<br>
 Promotional video: https://youtu.be/8qJjoFlDV9E<br>
-**Problem Space**:(Reference from 2.2.3 Problem Space) / https://github.com/jianqi11/Future-team/wiki/2.-Ongoing-Documentation-of-Teamwork#223-problem-space
+**Problem Space**:(Reference from [2.2.3 Problem Space]) / https://github.com/jianqi11/Future-team/wiki/2.-Ongoing-Documentation-of-Teamwork#223-problem-space
 <br><br>
 **Process**: We have it all documented in 2.Ongoing Documentation of Teamwork => https://github.com/jianqi11/Future-team/wiki/2.-Ongoing-Documentation-of-Teamwork 
 <br>:)
